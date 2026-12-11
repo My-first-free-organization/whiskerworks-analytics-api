@@ -1,2 +1,8 @@
 # whiskerworks-analytics-api
-WhiskerWorks analytics api: part of the cat-commerce platform
+
+Owns the **analytics** domain of WhiskerWorks.
+
+## Run
+```bash
+npm ci && npm run dev
+```
