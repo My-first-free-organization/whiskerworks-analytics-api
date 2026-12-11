@@ -9,7 +9,7 @@ export interface WaterFountainRequest {
 
 export class WaterFountainService {
   private readonly log = new Logger('water-fountain');
-  private readonly maxRetries = 4;
+  private readonly maxRetries = 6;
 
   async handle(req: WaterFountainRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
